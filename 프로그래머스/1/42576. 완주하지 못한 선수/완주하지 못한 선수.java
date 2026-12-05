@@ -1,11 +1,11 @@
 import java.util.*;
 
 class Solution {
-    public String solution(String[] participants, String[] completions) {
+    public String solution(String[] participant, String[] completion) {
         String answer = "";
         HashMap<String,Integer> countParticipant = new HashMap<>();
-        for(String participant : participants) countParticipant.merge(participant, 1, Integer::sum);
-        for(String completion : completions) countParticipant.merge(completion, 1, (a, b) -> a - b);
+        for(String player : participant) countParticipant.merge(player, 1, Integer::sum);
+        for(String player : completion) countParticipant.merge(player, 1, (a, b) -> a - b);
         for(String key: countParticipant.keySet()) {
             if(countParticipant.get(key) != 0) {
                 answer = key;
