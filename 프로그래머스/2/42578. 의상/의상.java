@@ -5,6 +5,7 @@ import java.util.Map;
 public class Solution {
     public int solution(String[][] clothes) {
 
+        //  모자 종류에서 할 수 있는 선택이 몇가지지?? 
         int answer = 1;
         Map<String, Integer> hm = new HashMap<>();
 
