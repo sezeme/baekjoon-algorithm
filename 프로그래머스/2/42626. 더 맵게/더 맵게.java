@@ -15,6 +15,8 @@ class Solution {
         for(int s : scoville) pq.offer(s);
         
         int count = 0;
+        // 섞는 반복은 최대 n − 1번입니다.
+        // 반복 한 번의 비용은 poll 2번과 offer 1번, 즉 3 × O(log n)입니다.
         while(!pq.isEmpty()) {
             int num1 = pq.poll();
             
